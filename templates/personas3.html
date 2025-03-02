@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Personas - Zatify</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="header"><h1>Personas Zatify</h1></div>
+    {% for persona in personas %}
+        <div class="persona">
+            <h2>{{ persona['nom'] }}</h2>
+            <p>Âge: {{ persona['âge'] }}</p>
+            <p>Besoins: {{ persona['besoins'] }}</p>
+            <p>Frustrations: {{ persona['frustrations'] }}</p>
+        </div>
+    {% endfor %}
+</body>
+</html>

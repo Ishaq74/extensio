@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Rapport Stratégique - Zatify</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="header"><h1>Rapport Stratégique Zatify</h1></div>
+    <h2>Mots-clés</h2>
+    <p>{{ keywords }}</p>
+    <h2>Plan de site</h2>
+    <div class="mermaid">{{ sitemap | safe }}</div>
+    <h2>Personas</h2>
+    {{ personas | safe }}
+    <h2>Tableau de contenu</h2>
+    {{ content_table | safe }}
+</body>
+</html>
